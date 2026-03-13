@@ -1,0 +1,16 @@
+ @import "tailwindcss";
+ 
+body {
+  margin: 0;
+  background-color: #020617;
+  color: white;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  cursor: default;
+}
+
+button {
+  cursor: pointer;
+}
